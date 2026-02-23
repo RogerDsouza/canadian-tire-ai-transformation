@@ -1,0 +1,4 @@
+Scenario,Annual Benefit (CAD),3-Year Cumulative Benefit (CAD),Total Investment (CAD),ROI %,Payback (Months)
+Conservative (0.05%),630906.0,1892718.0,1310000,44.5,24.9
+Base (0.25%),2478906.0,7436718.0,1310000,467.7,6.3
+Aggressive (0.50%),4788906.0,14366718.0,1310000,996.7,3.3
